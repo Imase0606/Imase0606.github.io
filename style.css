@@ -1,0 +1,224 @@
+:root {
+  color-scheme: light;
+  --paper: #f5f0e8;
+  --pine: #19302b;
+  --cream: #fff8ed;
+  --muted: #c2d2c6;
+  --peach: #f3cab1;
+  background: var(--paper);
+  color: #4f574f;
+  font: 100%/1.5 system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: grid;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+}
+
+a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+.page {
+  width: min(100%, 88rem);
+  margin-inline: auto;
+  padding: clamp(1rem, 5vw, 4.5rem);
+}
+
+/* Split banner adapted from Story by HTML5 UP (CC BY 3.0). */
+.banner.style1 {
+  display: flex;
+  align-items: stretch;
+  min-height: clamp(34rem, 75vh, 47rem);
+  overflow: hidden;
+  border-radius: 1rem;
+  background: var(--pine);
+  color: var(--cream);
+}
+
+.banner > .content {
+  display: flex;
+  flex: 0 0 46%;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+  padding: clamp(2rem, 5.2vw, 5rem);
+}
+
+.university-mark {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin: 0 0 1.5rem;
+  color: var(--peach);
+  font-size: 0.9rem;
+  letter-spacing: 0.2em;
+}
+
+.university-mark::before {
+  width: 1.7rem;
+  height: 1px;
+  background: currentColor;
+  content: "";
+}
+
+h1 {
+  max-width: 6.5ch;
+  margin: 0;
+  font: 400 clamp(4.5rem, 8.7vw, 8rem)/0.91 Georgia, serif;
+  letter-spacing: -0.065em;
+}
+
+.major {
+  margin: 1.65rem 0 0;
+  color: var(--muted);
+  font-size: clamp(1.125rem, 1.6vw, 1.375rem);
+}
+
+.major a {
+  text-decoration-color: #879f92;
+}
+
+address {
+  margin-top: clamp(2.25rem, 4vw, 3.75rem);
+  font-style: normal;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.actions li {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.button {
+  display: grid;
+  gap: 0.15rem;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid #698078;
+  border-radius: 0.55rem;
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+  text-decoration: none;
+}
+
+.button .label {
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+
+.button.email {
+  border-color: var(--peach);
+  background: var(--peach);
+  color: #2f231f;
+}
+
+.button.email .label {
+  color: #634538;
+}
+
+.button:hover {
+  border-color: var(--cream);
+}
+
+.button.email:hover {
+  border-color: var(--cream);
+  background: var(--cream);
+}
+
+.button.email:focus-visible {
+  outline-color: var(--cream);
+}
+
+.banner > .image {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  background: #6c6e62;
+}
+
+.image img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.image figcaption {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: grid;
+  gap: 0.15rem;
+  padding: 3rem clamp(1.25rem, 3vw, 2.5rem) 1.4rem;
+  background: linear-gradient(transparent, rgb(21 30 24 / 90%));
+  color: white;
+}
+
+.image figcaption strong {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.image figcaption span {
+  font-size: 0.8125rem;
+}
+
+.credits {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.35rem 1.5rem;
+  padding: 0.9rem 0.15rem 0;
+  font-size: 0.75rem;
+}
+
+.credits p {
+  margin: 0;
+}
+
+@media (max-width: 48rem) {
+  .banner.style1 {
+    flex-direction: column;
+    min-height: 0;
+  }
+
+  .banner > .content {
+    flex-basis: auto;
+    padding: clamp(1.4rem, 6vw, 3rem);
+  }
+
+  h1 {
+    max-width: none;
+    font-size: clamp(3.25rem, 12vw, 6rem);
+  }
+
+  .banner > .image {
+    flex: none;
+    aspect-ratio: 4 / 3;
+  }
+}
